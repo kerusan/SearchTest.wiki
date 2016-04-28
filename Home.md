@@ -36,7 +36,11 @@ The LightObject framework has a wide spectre of functionality for constructing a
 
 * __A model driven metadata definition of the content and the structure of the data using an Xcode model complient definition.__ 
 
-   It's possible to create the metadata model in Xcode model builder or by hand and let this model reside in the application or on the server. Models consists of entities, attributes and relationships to other entities. See more in the chapter named [Model driven Object structure](#head2).
+   It's possible to create the metadata model in Xcode model builder or by hand and let this model reside in the application or on the server. When the application initalizes the LightObject framework it asks the backend for the model. 
+   
+   Models consists of entities, attributes and relationships to other entities. Each of there have properties that tells the LightObject framework how it should handle them in different situations.
+   
+   See more in the chapter named [Model driven Object structure](#head2).
    
 * __A fetch is defined by specifying the entity and in cases a predicate and/or an operator.__ 
 
@@ -60,10 +64,27 @@ The LightObject framework has a wide spectre of functionality for constructing a
 
    When objects are fetched they are registrated in the `LOObjectContext`. This context keeps track of changes done to the objects and can also tell if the object is stored or newly created. Some other functions are creating new objects of a type, insert objects and delete objects in the context. It also handles the relationship between the objects.
    
+* __Requesting objects asyncronously from backend datasource are also done using an `LOObjectContext`.__
+
+   Since the backend data source probably resides at a server elsewhere than the application LightObject is using an asyncronous protocol to request data. Therfore the `LOObjectContext` implements request methods using callbacks. This is nicely handled using a delegate or preferably using a completion handler.
+   
+   Example:
+   
+   `
+   var objectContext = = [[LOObjectContext alloc] init];
+   var predicate = [CPPredicate predicateWithFormat: @"firstname like 'J*' and 'surname = 'Bach'"];
+   var fetchSpecification = [LOFetchSpecification fetchSpecificationForEntityNamed:@"Person"];`
+   [fetchSpecification setPredicate:predicate];
+   [objectContext requestObjectsWithFetchSpecification:fetchSpecification withCompletionHandler:function(persons, statusCode) {
+   		if (statusCode === 200 && [persons count] > 0) myFetchedPersons = persons;
+   }];
+   `
+
 * __Objects can be kept in array controllers and object controllers for easy access.__
 
-   Since bindings is on of the key features in an Cappuccino application LightObject implements a subclass to `CPArrayController` called `LOArrayController`. Using this controller bindings to views and other objects are easy done using the Xcode InterfaceBuiler or using code. This is a key feature for creating a whole CRUD application in InterfaceBuilder using no code at all.
+   Since bindings is on of the key features in a Cappuccino application LightObject implements a subclass to `CPArrayController` called `LOArrayController`. Using this controller in connection with the CPObjectController and bindings to views and other objects are easily setup either using the Xcode InterfaceBuilder or using code. This is a key feature for creating a whole CRUD application in InterfaceBuilder using no code at all.
    
+
 -----
 
 
