@@ -40,14 +40,27 @@ The LightObject framework has a wide spectre of functionality for constructing a
    
 * __A fetch is defined by specifying the entity and in cases a predicate and/or an operator.__ 
 
-   A fetch is defined using a `LOFetchSpecification` that can have predicates and operators. This makes it easy to fetch the a count or a sorted list of object if the server backend can handle it. See more in the chapter named [Common used API](#head3) and in the chapter named [Using predicate to fetch objects](#head4).
+   A fetch is defined using a `LOFetchSpecification` that can have predicates and operators. This makes it easy to fetch the a count or a sorted list of objects if the server backend can handle it. A simple fetch specification can be done like this:
+   Example:
+   `var fetchSpecification = [LOFetchSpecification fetchSpecificationForEntityNamed:@"Person"];`
+   
+   See more in the chapter named [Common used API](#head3) and in the chapter named [Using predicate to fetch objects](#head4).
    
 * __Filtering objects is done using a `CPPredicate`.__
 
-   So accessing an object using a primary key or filtering objects of a special entity is done by constructing a predicate similar to the WHERE clause in an SQL statement. It can be an easy predicate like "socialSecurityNumber = '2420129'" or a mode complicated like "firstname = 'Marion' and 'surname = "B*' and organisation.name = 'Apple'". In the last example there is a relationship between the Person entity and the Organisation entity. 
+   So accessing an object using a primary key or filtering objects of a special entity is done by constructing a predicate similar to the WHERE clause in an SQL statement. It can be an easy predicate like "socialSecurityNumber = '2420129'" or a mode complicated like "firstname = 'Marion' and 'surname like 'M*' and organisation.name = 'Apple'". In the last example there is a relationship between the Person entity and the Organisation entity. 
+   Example:
+   `var predicate = [CPPredicate predicateWithFormat: @"firstname like 'J*' and 'surname = 'Bach'"];`
+   
+* __Objects are localy stored in an `LOObjectContext` who keeps track of changes done.__
 
+   When objects are fetched they are registrated in the `LOObjectContext`. This context keeps track of changes done to the objects and can also tell if the object is stored or newly created. Some other functions are creating new objects of a type, insert objects and delete objects in the context. It also handles the relationship between the objects.
+   
+* __Objects can be kept in array controllers and object controllers for easy access.__
 
------
+   Since bindings is on of the key features in an Cappuccino application LightObject implements a subclass to `CPArrayController` called `LOArrayController`. Using this controller bindings to views and other objects are easy done using the Xcode InterfaceBuiler or using code. This is a key feature for creating a whole CRUD application in InterfaceBuilder using no code at all.
+   
+----- 
 
 
 ## <a name="head2"></a> Model driven Object structure
