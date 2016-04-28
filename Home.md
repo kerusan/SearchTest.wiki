@@ -7,6 +7,8 @@ To fetch data one will need some kind of server backend that handles the request
 
 
 ## Contents
+=====
+
 [Functionality overview](#head1)
 
 
@@ -27,6 +29,7 @@ To fetch data one will need some kind of server backend that handles the request
 
 [Examples](#head7)
 
+=====
 
 
 ### <a name="head1"></a> Functionality overview
