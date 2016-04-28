@@ -38,11 +38,11 @@ The LightObject framework has a wide spectre of functionality for constructing a
 
    It's possible to create the metadata model in Xcode model builder or by hand and let this model reside in the application or on the server. Models consists of entities, attributes and relationships to other entities. See more in the chapter named [Model driven Object structure](#head2).
    
-* __Fetching using operators can be done by adding an__ 
+* __A fetch is defined by specifying the entity and in cases a predicate and/or an operator.__ 
 
-   A fetch is defined using a LOFetchSpecification that can have predicates and operators. This makes it easy to fetch the a count or a sorted list of object if the server backend can handle it. See more in the chapter named [Common used API](#head3) and in the chapter named [Using predicate to fetch objects](#head4).
+   A fetch is defined using a `LOFetchSpecification` that can have predicates and operators. This makes it easy to fetch the a count or a sorted list of object if the server backend can handle it. See more in the chapter named [Common used API](#head3) and in the chapter named [Using predicate to fetch objects](#head4).
    
-* __It is easy to filter objects using a CPPredicate.__
+* __Filtering objects is done using a `CPPredicate`.__
 
    So accessing an object using a primary key or filtering objects of a special entity is done by constructing a predicate similar to the WHERE clause in an SQL statement. It can be an easy predicate like "socialSecurityNumber = '2420129'" or a mode complicated like "firstname = 'Marion' and 'surname = "B*' and organisation.name = 'Apple'". In the last example there is a relationship between the Person entity and the Organisation entity. 
 
