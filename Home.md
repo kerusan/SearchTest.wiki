@@ -28,33 +28,39 @@ To fetch data one will need some kind of server backend that handles the request
 
 [Examples](#head7)
 
-=====
+-----
 
 
 ### <a name="head1"></a> Functionality overview
------
+=====
 
 
 ### <a name="head2"></a> Model driven Object structure
------
+=====
+
 
 
 ### <a name="head3"></a> Common used API
------
+=====
+
 
 
 ### <a name="head4"></a> Using predicate to fetch objects
------
+=====
+
 
 
 ### <a name="head5"></a> Faulting and lazy fetch
------
+=====
+
 
 
 ### <a name="head6"></a> The REST like protocol
------
+=====
+
 
 
 ### <a name="head7"></a> Examples
------
+=====
+
 
