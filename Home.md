@@ -71,13 +71,13 @@ The LightObject framework has a wide spectre of functionality for constructing a
    Example:
    
    `
-   var objectContext = = [[LOObjectContext alloc] init];
-   var predicate = [CPPredicate predicateWithFormat: @"firstname like 'J*' and 'surname = 'Bach'"];
-   var fetchSpecification = [LOFetchSpecification fetchSpecificationForEntityNamed:@"Person"];
-   [fetchSpecification setPredicate:predicate];
-   [objectContext requestObjectsWithFetchSpecification:fetchSpecification withCompletionHandler:function(persons, statusCode) {
-   		if (statusCode === 200 && [persons count] > 0) myFetchedPersons = persons;
-   }];
+    var objectContext = [[LOObjectContext alloc] init];
+    var predicate = [CPPredicate predicateWithFormat: @"firstname like 'J*' and 'surname = 'Bach'"];
+    var fetchSpecification = [LOFetchSpecification fetchSpecificationForEntityNamed:@"Person"];
+    [fetchSpecification setPredicate:predicate];
+    [objectContext requestObjectsWithFetchSpecification:fetchSpecification withCompletionHandler:function(persons, statusCode) {
+     if (statusCode === 200 && [persons count] > 0) myFetchedPersons = persons;
+    }];
    `
 
 * __Objects can be kept in array controllers and object controllers for easy access.__
