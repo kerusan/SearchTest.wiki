@@ -34,7 +34,14 @@ To fetch data one will need some kind of server backend that handles the request
 ## <a name="head1"></a> Functionality overview
 
 
-To fetch data one will need some kind of server backend that handles the requests for data used in the client application. There is a generic backend application running under node that can be downloaded called [objj-backend](https://github.com/mrcarlberg/objj-backend). It uses a [PostgreSQL](http://www.postgresql.org) database engine to store the data.
+The LightObject framework has a wide spectre of functionality for constructing and accessing object structures. 
+
+* __A model driven metadata definition of the content and the structure of the data using an Xcode model complient definition.__ 
+...It's possible to create the metadata model in Xcode model builder or by hand and let this model reside in the application or on the server. Models consists of entities, attributes and relationships to other entities. See more in the chapter named [Model driven Object structure](#head2).
+* __It is easy to fetch and filter objects using a CPPredicate.__
+... So accessing an object using a primary key or filtering objects of a special entity is done by constructing a predicate similar to the WHERE clause in an SQL statement. It can be an easy predicate like "socialSecurityNumber = '2420129'" or a mode complicated like "firstname = 'Marion' and 'surname = "B*' and organisation.name = 'Apple'". In the last example there is a relationship between the Person entity and the Organisation entity.
+* __xxx__
+
 
 -----
 
@@ -42,7 +49,7 @@ To fetch data one will need some kind of server backend that handles the request
 ## <a name="head2"></a> Model driven Object structure
 
 
-To fetch data one will need some kind of server backend that handles the requests for data used in the client application. There is a generic backend application running under node that can be downloaded called [objj-backend](https://github.com/mrcarlberg/objj-backend). It uses a [PostgreSQL](http://www.postgresql.org) database engine to store the data.
+Something interesting
 
 
 -----
@@ -51,16 +58,44 @@ To fetch data one will need some kind of server backend that handles the request
 ## <a name="head3"></a> Common used API
 
 
+Something interesting
+
+
+-----
+
+
 ## <a name="head4"></a> Using predicate to fetch objects
+
+
+Something interesting
+
+
+-----
 
 
 ## <a name="head5"></a> Faulting and lazy fetch
 
 
+Something interesting
+
+
+-----
+
+
 ## <a name="head6"></a> The REST like protocol
+
+
+Something interesting
+
+
+-----
 
 
 ## <a name="head7"></a> Examples
 
 
+Something interesting
+
+
 -----
+
