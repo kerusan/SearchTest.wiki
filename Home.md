@@ -31,16 +31,19 @@ To fetch data one will need some kind of server backend that handles the request
 -----
 
 
-### <a name="head1"></a> Functionality overview
-=====
+### <a name="head1"></a> Functionality overview =====
 
 
 ### <a name="head2"></a> Model driven Object structure
+
 =====
 
 
 
 ### <a name="head3"></a> Common used API
+
+
+
 =====
 
 
