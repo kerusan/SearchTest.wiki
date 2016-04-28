@@ -34,7 +34,18 @@ To fetch data one will need some kind of server backend that handles the request
 ## <a name="head1"></a> Functionality overview
 
 
+To fetch data one will need some kind of server backend that handles the requests for data used in the client application. There is a generic backend application running under node that can be downloaded called [objj-backend](https://github.com/mrcarlberg/objj-backend). It uses a [PostgreSQL](http://www.postgresql.org) database engine to store the data.
+
+-----
+
+
 ## <a name="head2"></a> Model driven Object structure
+
+
+To fetch data one will need some kind of server backend that handles the requests for data used in the client application. There is a generic backend application running under node that can be downloaded called [objj-backend](https://github.com/mrcarlberg/objj-backend). It uses a [PostgreSQL](http://www.postgresql.org) database engine to store the data.
+
+
+-----
 
 
 ## <a name="head3"></a> Common used API
