@@ -84,7 +84,7 @@ The LightObject framework has a wide spectre of functionality for constructing a
 
 * __Objects can be kept in array controllers and object controllers for easy access.__
 
-   Since bindings is on of the key features in a Cappuccino application LightObject implements a subclass to `CPArrayController` called `LOArrayController`. Using this controller in connection with the CPObjectController and bindings to views and other objects are easily setup either using the Xcode InterfaceBuilder or using code. This is a key feature for creating a whole CRUD application in InterfaceBuilder using no code at all.
+   Since bindings is one of the key features in a Cappuccino application LightObject implements a subclass to `CPArrayController` called `LOArrayController`. Using this controller, in connection with the CPObjectController and bindings to views like CPControl subclasses, it is easy to setup a userinterface either using the Xcode InterfaceBuilder or using code. This is the key feature for creating a whole CRUD application in InterfaceBuilder using no code at all.
    
 
 -----
