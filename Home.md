@@ -92,6 +92,11 @@ The LightObject framework has a wide spectre of functionality for constructing a
    By default the object context is set to auto commit where all changes will be save when the change occur. But it can also be set to not autocommit, in that case the object context stores all changes until it gets either a `saveChanges` message or a `revert` message. The `saveChanges` message creates a JSON structure with the changes, whether inserts, changes or deletes, and sends them via the object store to the backend. It looks fore that the changes is done in the right order.
    
 
+* __When relationship between enties in the model are present, fetching objects creates faults to the related objects.__
+
+   In order to handle fetching objects with relaionship to other objects, LightObject framework creates faults to the related object. Faults are not triggered until they are accessed. This is crucial to avoid all data in the database. Since all requests are handled asynchronously it is important to make sure code that is depending on the actual values is runned after the fault is completely fetched. In case binding is used the binding will update the UI when the fault is completely fetched.
+   
+
 -----
 
 
