@@ -37,12 +37,11 @@ To fetch data one will need some kind of server backend that handles the request
 The LightObject framework has a wide spectre of functionality for constructing and accessing object structures. 
 
 * __A model driven metadata definition of the content and the structure of the data using an Xcode model complient definition.__ 
-
-...It's possible to create the metadata model in Xcode model builder or by hand and let this model reside in the application or on the server. Models consists of entities, attributes and relationships to other entities. See more in the chapter named [Model driven Object structure](#head2).
+⋅⋅⋅It's possible to create the metadata model in Xcode model builder or by hand and let this model reside in the application or on the server. Models consists of entities, attributes and relationships to other entities. See more in the chapter named [Model driven Object structure](#head2).
 
 * __It is easy to fetch and filter objects using a CPPredicate.__
 
-... So accessing an object using a primary key or filtering objects of a special entity is done by constructing a predicate similar to the WHERE clause in an SQL statement. It can be an easy predicate like "socialSecurityNumber = '2420129'" or a mode complicated like "firstname = 'Marion' and 'surname = "B*' and organisation.name = 'Apple'". In the last example there is a relationship between the Person entity and the Organisation entity.
+⋅⋅⋅So accessing an object using a primary key or filtering objects of a special entity is done by constructing a predicate similar to the WHERE clause in an SQL statement. It can be an easy predicate like "socialSecurityNumber = '2420129'" or a mode complicated like "firstname = 'Marion' and 'surname = "B*' and organisation.name = 'Apple'". In the last example there is a relationship between the Person entity and the Organisation entity.
 * __xxx__
 
 
@@ -101,4 +100,3 @@ Something interesting
 
 
 -----
-
