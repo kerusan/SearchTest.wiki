@@ -7,7 +7,6 @@ To fetch data one will need some kind of server backend that handles the request
 
 
 ## Contents
-=====
 
 [Functionality overview](#head1)
 
