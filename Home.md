@@ -103,7 +103,7 @@ The LightObject framework has a wide spectre of functionality for constructing a
 ## <a name="head2"></a> Model driven Object structure
 
 
-The ability to create a data model in Xcode is timesaving and it can also give the modeler a birds view of the the applications data. What is created is actually a dir with the appendix .xcdatamodeld that contains the XML file that defines the model. Of cause this XML file can be constructed without Xcode as well. The XML structure is explained 
+The ability to create a data model in Xcode is timesaving and it can also give the modeler a birds view of the the applications data. What is created is actually a directory with the appendix .xcdatamodeld that contains the XML file that defines the model. Of cause this XML file can be constructed without Xcode as well. The XML structure is explained 
 
 Here is a much simplified standard .xcdatamodeld content file example:
 ```xml
@@ -123,9 +123,17 @@ Here is a much simplified standard .xcdatamodeld content file example:
 </model>
 ```
 
-LightObject reads this file and so it can understand the data recieve from backend, it uses it to create and populate the objects in the application. 
+LightObject reads this file so it can understand the data recieve from a backend, it uses it to create and populate the objects in the application. Only a subset of the info CoreData uses is valid in LightObject.
 
-In the model it's possible to add properties to entities, attributes and relationships. Some of these properties that Xcode visualize are not used and some is not present in Xcode to set other than if you name them yourself in the user info part of the definition. 
+In the model it is possible to add properties to entities, attributes and relationships. Some of these properties that Xcode visualize are not used and some is not present in Xcode to set other than if you name them yourself in the user info part of the definition. A list of the properties used are explained here:
+
+|      |    P   |   Explanation                     |Optional|
+|------|--------|-----------------------------------|--------|
+|Entity|name    | Name of the entity                |        |
+|      |class	| The name of the class             |  Yes   |
+|      |xxxx    | Xxxxy                             |        |
+|      |xxxx    | Xxxxy                             |        |
+|      |xxxx    | Xxxxy                             |        |
 
 -----
 
