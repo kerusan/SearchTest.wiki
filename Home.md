@@ -103,7 +103,30 @@ The LightObject framework has a wide spectre of functionality for constructing a
 ## <a name="head2"></a> Model driven Object structure
 
 
-Something interesting
+The ability to create a data model in Xcode is timesaving and it can also give the modeler a birds view of the the applications data. What is created is actually a dir with the apendix .xcdatamodeld that contains the XML file that defines the model. Ofcause this XML file can be constructed without Xcode as well. The XML structure is explaned 
+
+Here is a much simplified standard .xcdatamodeld content file example:
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model userDefinedModelVersionIdentifier="" type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="10171" systemVersion="15E65" minimumToolsVersion="Xcode 7.0">
+    <entity name="Organization" syncable="YES">
+        <attribute name="city" optional="YES" syncable="YES"/>
+        <attribute name="name" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="streetaddress" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="employees" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Person" inverseName="organization" inverseEntity="Person" syncable="YES"/>
+    </entity>
+    <entity name="Person" syncable="YES">
+        <attribute name="firstname" optional="YES" attributeType="String" syncable="YES"/>
+        <attribute name="surname" optional="YES" attributeType="String" syncable="YES"/>
+        <relationship name="organization" optional="YES" maxCount="1" deletionRule="Nullify" destinationEntity="Organization" inverseName="employees" inverseEntity="Organization" syncable="YES"/>
+    </entity>
+    <elements>
+        <element name="Person" positionX="232" positionY="-3" width="128" height="88"/>
+        <element name="Organization" positionX="-54" positionY="-9" width="128" height="103"/>
+    </elements>
+</model>
+```
+
 
 
 -----
